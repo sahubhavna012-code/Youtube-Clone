@@ -1,0 +1,136 @@
+#search-bar{
+    flex:1;
+    height: 20px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    padding: 5px;
+    font-size: 20px;
+}
+.header{
+    height: 55px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: white;
+    border-bottom: 1px solid rgb(190, 190, 190);
+    z-index: 1;
+    min-width: 584px;
+}
+
+#left-section{    
+    width: 200px;
+    display: flex;
+    align-items: center;
+    
+}
+#middle-section{
+    flex: 1;
+    margin-left: 70px;
+    margin-right: 35px;
+    display: flex;
+    margin: 8px;
+    min-width: 0;
+    max-width: 500px;
+}
+#right-section{
+    width: 200px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-shrink: 1;
+}
+#menu{
+    width: 30px;
+    margin-left: 18px;
+}
+#Youtube{
+    width: 120px;
+    margin-left: 20px;
+}
+#search{
+    width:30px;
+    
+}
+#voice-search{
+    width: 25px;
+    
+}
+#searchh{
+    font-family: roboto,arial;
+    font-size: 20px;
+    border-radius: 2px;
+    border: 1px solid gray;
+    box-shadow: inset 0px 0px 2px rgba(0, 0, 0, 0.468);
+    padding-left: 10px;
+    flex:1;
+    min-width: 0;
+    width: 0;
+}
+
+#search-button, #voice-search-button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+#search-button{
+    background-color: rgb(240, 240, 240);
+    border: 1px solid gray;
+}
+#search-button .tooltip,#voice-search-button .tooltip{
+    position: absolute;
+    bottom: -30px;
+    right: 5px;
+    background-color: gray;
+    padding: 5px;
+    border-radius: 3px;
+    opacity: 0;
+    transition: opacity 0.15s;
+    pointer-events: none;
+    white-space: nowrap;
+
+}
+#search-button:hover .tooltip,#voice-search-button:hover .tooltip{
+    opacity: 1;
+}
+#voice-search-button{
+    border-radius: 50%;
+    border:none;
+    background-color: rgba(240, 240, 240, 0.931);
+    margin-left: 5px;
+}
+#photo{
+    height: 25px;
+    width:25px;
+    background-color: purple;
+    border-radius:50%;
+    margin-right: 10px;
+}
+#notification{
+    width: 25px;
+}
+#apps{
+    width: 25px;
+}
+#upload{
+    width: 25px;
+}
+.noti{
+    position: relative;
+}
+.notifications{
+    position: absolute;
+    right: -3px;
+    top: 0px;
+    background-color: red;
+    border-radius: 50%;
+    color: white;
+    padding: 2px 5px;
+    font-size: 11px;
+    font-family: Roboto,Arial;
+}
